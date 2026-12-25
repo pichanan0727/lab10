@@ -2,7 +2,18 @@
 using namespace std;
 
 //Write the function printO() here
-
+void printO(int a, int b){
+    if (a <= 0 || b <= 0){
+        cout << "Invalid input";
+        return;
+    }
+    for (int i = 1; i <= a; i++){
+        for (int j = 1; j <= b; j++){
+            cout << "O";
+        }
+        cout << "\n";
+    }
+}
 int main(){
 	
 	printO(2,2);
